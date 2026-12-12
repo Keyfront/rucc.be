@@ -1,0 +1,9 @@
+[keafile]
+
+_START_
+
+file_name: "source_code_link.url",
+file_description: "lnksc file to the source code repository",
+file: "source_code_link.url",
+
+_END_
