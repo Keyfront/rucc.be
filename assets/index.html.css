@@ -1,45 +1,146 @@
-header  {
-    background-color: #f0f0f0;
-    padding: 20px;
-    text-align: center;
-    font-family: Arial, sans-serif;
+* {
+    box-sizing: border-box;
 }
+
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
-    padding: 15px;
-}
-body h2 {
-    color: #333;
-}
-body p {
-    color: #666;
-}
-body ul {
-    list-style-type: none;
-    padding: 0;
-}
-body a {
-    color: #3571cc;
-    text-decoration: none;
-}
-body a:hover {
-    text-decoration: underline;
-}
-footer {
-    background-color: #f0f0f0;
-    padding: 10px;
-    text-align: left;
+    padding: 24px;
+    background-color: #f3f6fa;
+    color: #263445;
     font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
-footer ul {
-    list-style-type: none;
+
+.site-header,
+.page-content,
+.site-footer {
+    width: 100%;
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.site-header {
+    padding: 28px 24px;
+    border-radius: 8px;
+    background-color: #e8f1fb;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: #1d3552;
+}
+
+.site-header p {
+    margin: 8px 0 0;
+    color: #526579;
+}
+
+.page-content {
+    margin-top: 24px;
+    padding: 28px;
+    border: 1px solid #dce4ed;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.page-content h2 {
+    margin-top: 0;
+    color: #263445;
+}
+
+.page-content p {
+    color: #5c6876;
+}
+
+.link-list,
+.project-list,
+.site-footer ul {
+    margin: 0;
     padding: 0;
+    list-style: none;
 }
-footer a {
-    color: #333;
+
+.link-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid #e5eaf0;
+}
+
+.link-list li:first-child {
+    padding-top: 0;
+}
+
+.link-list li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.link-title {
+    display: inline-block;
+    color: #245da8;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.35;
     text-decoration: none;
 }
-footer a:hover {
+
+.link-title:hover,
+.project-list a:hover,
+.site-footer a:hover {
     text-decoration: underline;
+}
+
+.link-status {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: #fff2d6;
+    color: #77520b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    vertical-align: 2px;
+}
+
+.link-description {
+    margin: 5px 0 0;
+    color: #667382;
+    font-size: 0.95rem;
+}
+
+.project-list li {
+    margin: 8px 0;
+}
+
+.project-list a,
+.site-footer a {
+    color: #245da8;
+    text-decoration: none;
+}
+
+.site-footer {
+    margin-top: 20px;
+    padding: 18px 24px;
+    border-radius: 8px;
+    background-color: #e8f1fb;
+    color: #526579;
+}
+
+.site-footer p {
+    margin: 0 0 8px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+
+    .site-header {
+        padding: 22px 18px;
+    }
 }

@@ -1,5 +1,5 @@
 body {
-    background-color: #000000;
+    background-color: #690092;
     font-family: Arial, sans-serif;
     margin: 0;
 }
@@ -7,9 +7,21 @@ h1, h2, h3, h4, h5, h6 {
     color: #ffffff;
 }
 pre {
-    background-color: #1a1a1a;
+    background-color: #1a1a1a3f;
     color: #f0f0f0;
     padding: 10px;
     border-radius: 5px;
     overflow-x: auto;
+}
+pre:hover {
+    background-image: linear-gradient(to right, #ff000050, #24352450, #26266350);
+    );
+}
+pre.mozilla:hover {
+    background-image: linear-gradient(to bottom, #ff000050, #24352450, #26266350);
+    );
+}
+a {
+    color: #ffffff;
+    text-decoration: underline;
 }
